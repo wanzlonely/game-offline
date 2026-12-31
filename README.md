@@ -1,16 +1,25 @@
-# Nova Breakout (game-offline)
+# game-offline — Nova Breakout
 
-Game offline PWA (Progressive Web App) — **Nova Breakout**.
+Repository **public** berisi game offline PWA **Nova Breakout** (dari file `nova-breakout.zip`).
+
+**URL repo:** https://github.com/wanzlonely/game-offline
 
 ## Cara main
-1. Buka `index.html` di browser, atau host folder ini sebagai static site.
-2. Bisa diinstall sebagai aplikasi (PWA) lewat browser (Add to Home Screen).
-3. Kontrol: drag untuk gerak, tombol Ultimate, keyboard (panah/WASD + Space).
+1. Clone atau download ZIP repo ini.
+2. Buka `index.html` di browser modern (Chrome/Edge/Firefox).
+3. Atau host folder sebagai static site (GitHub Pages, Netlify, dll).
+4. Bisa di-install sebagai aplikasi (PWA) lewat menu browser "Install" / "Add to Home Screen".
 
-## Isi
-- `index.html` — entry
-- `js/game.js` + `js/engine.js` — logic game
-- `style.css`, `sw.js` (service worker), `manifest.webmanifest`
-- Icon: `icon-192.png`, `icon-512.png`
+**Kontrol:**
+- Drag / sentuh untuk gerak karakter
+- Tombol Ultimate (kanan bawah) atau spasi
+- Keyboard: panah / WASD + Enter / Space
 
-Repo dibuat dari arsip `nova-breakout.zip`.
+## Struktur
+- `index.html` — entry point
+- `js/game.js` — logic utama game
+- `js/engine.js` — sprite & sfx helper
+- `style.css`, `sw.js` (service worker offline), `manifest.webmanifest`
+- Icon PWA: `icon-192.png` & `icon-512.png` (silakan upload dari zip asli jika ingin lengkap)
+
+Selamat bermain!
